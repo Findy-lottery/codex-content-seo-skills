@@ -1,0 +1,17 @@
+[
+  {
+    "skill": "blog-content",
+    "result": "Skill is valid!",
+    "launcher_help": true
+  },
+  {
+    "skill": "geo-seo",
+    "result": "Skill is valid!",
+    "launcher_help": true
+  },
+  {
+    "skill": "seo-workflows",
+    "result": "Skill is valid!",
+    "launcher_help": true
+  }
+]

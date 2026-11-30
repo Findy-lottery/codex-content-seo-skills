@@ -1,0 +1,109 @@
+[
+  {
+    "skill": "blog-content",
+    "suite": "blog",
+    "repository": "https://github.com/AgriciDaniel/claude-blog",
+    "commit": "4f9c2cb8fd17f594e868d6c2ce0e8fb2c971f987",
+    "files": 1038,
+    "workflows": 33,
+    "entry": "skills/blog/WORKFLOW.md",
+    "adaptations": [
+      "SKILL.md renamed WORKFLOW.md inside upstream to prevent duplicate discovery",
+      "Markdown links to SKILL.md updated to WORKFLOW.md",
+      "Original runtime code retained except listed local patches"
+    ],
+    "localPatches": [
+      "brain/scripts/audit_brain.py",
+      "brain/tests/test_installer_ownership.py",
+      "brain/tests/test_pipeline.py",
+      "scripts/consistency_check.py",
+      "scripts/installer_ownership.py",
+      "scripts/load_untrusted_root.py",
+      "scripts/validate_public_release.py",
+      "scripts/validate_skills.py",
+      "tests/test_blog_delivery_contract.py",
+      "tests/test_command_coherence.py",
+      "tests/test_content_currency.py",
+      "tests/test_dependency_plugin_validate_tolerance.py",
+      "tests/test_editorial_contracts.py",
+      "tests/test_google_updates_ledger.py",
+      "tests/test_legacy_ownership_inventory.py",
+      "tests/test_load_untrusted_root.py",
+      "tests/test_quality_gate.py",
+      "tests/test_release_safeguards.py",
+      "tests/test_runtime_state.py",
+      "tests/test_scripts_wave3_installer.py",
+      "tests/test_scripts_wave3_ledger.py",
+      "tests/test_security_guardrails.py",
+      "tests/test_security_v1_8_0.py",
+      "tests/test_skill_frontmatter.py",
+      "tests/test_unix_installer_ownership.py",
+      "tests/test_version_coherence.py",
+      "tests/test_wave3_side_effect_skills.py",
+      "tests/test_wave3_skill_contracts.py",
+      "tests/test_windows_installer_ownership.py",
+      "scripts/quality_gate.py"
+    ]
+  },
+  {
+    "skill": "geo-seo",
+    "suite": "geo",
+    "repository": "https://github.com/zubair-trabzada/geo-seo-claude",
+    "commit": "989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c",
+    "files": 69,
+    "workflows": 16,
+    "entry": "geo/WORKFLOW.md",
+    "adaptations": [
+      "SKILL.md renamed WORKFLOW.md inside upstream to prevent duplicate discovery",
+      "Markdown links to SKILL.md updated to WORKFLOW.md",
+      "Original runtime code retained except listed local patches"
+    ],
+    "localPatches": [
+      "scripts/crm_dashboard.py",
+      "scripts/webapp/app.py"
+    ]
+  },
+  {
+    "skill": "seo-workflows",
+    "suite": "seo",
+    "repository": "https://github.com/AgriciDaniel/claude-seo",
+    "commit": "5d7d85ef32ade08dd4265cb678af8357ca6e6098",
+    "files": 595,
+    "workflows": 40,
+    "entry": "skills/seo/WORKFLOW.md",
+    "adaptations": [
+      "SKILL.md renamed WORKFLOW.md inside upstream to prevent duplicate discovery",
+      "Markdown links to SKILL.md updated to WORKFLOW.md",
+      "Original runtime code retained except listed local patches"
+    ],
+    "localPatches": [
+      "scripts/consistency_check.py",
+      "scripts/google_report.py",
+      "scripts/iptc_ai_label.py",
+      "scripts/page_checks.py",
+      "scripts/portability_check.py",
+      "scripts/sync_flow.py",
+      "tests/test_agent_mcp_permissions.py",
+      "tests/test_agent_untrusted_content.py",
+      "tests/test_ai_crawler_claims.py",
+      "tests/test_audit_agent_turn_budget.py",
+      "tests/test_audit_instructions.py",
+      "tests/test_backlink_score_gate.py",
+      "tests/test_banana_install_layout.py",
+      "tests/test_cluster_map_escaping.py",
+      "tests/test_extension_mirrors.py",
+      "tests/test_file_size_limits.py",
+      "tests/test_google_report_full_audit.py",
+      "tests/test_gsc_query.py",
+      "tests/test_hosted_plugin_layout.py",
+      "tests/test_manifest_consistency.py",
+      "tests/test_parasite_risk_and_extensions.py",
+      "tests/test_portability.py",
+      "tests/test_runtime.py",
+      "tests/test_schema_graph_semantics.py",
+      "tests/test_seo_updates_limit.py",
+      "tests/test_sitemap_news_limit.py",
+      "scripts/drift_baseline.py"
+    ]
+  }
+]
